@@ -1,0 +1,34 @@
+REQUIRED ASSETS FOR AAA THIRD-PERSON MOVEMENT
+
+CORE ANIMATIONS (have):
+- idle.glb
+- walk.glb
+- run.glb
+
+DIRECTIONAL ANIMATIONS (have):
+- walk_back.glb
+- left_strafe.glb
+- right_strafe.glb
+
+CRITICAL FOR AAA (missing):
+- turn_180.glb (180° pivot - prevents foot sliding on quick turns)
+- stop_walk.glb (planting animation - prevents sliding on stop)
+- stop_run.glb (planting from run)
+
+OPTIONAL (enhancement):
+- walk_turn_left_90.glb
+- walk_turn_right_90.glb
+- run_turn_left_90.glb
+- run_turn_right_90.glb
+
+CODE IMPLEMENTATIONS (will do):
+- Critical Damping Springs (input smoothing)
+- Camera vector flattening (proper horizontal projection)
+- Trajectory prediction (0.5s, 1.0s, 1.5s ahead)
+- Radial deadzones + response curves
+- Inertialization (quintic polynomial transitions)
+- Stride warping (procedural foot adjustment)
+
+VERDICT: Can achieve strong AAA feel with current + turn/stop animations.
+Motion Matching requires massive database (not feasible).
+Inertialization + proper input processing = 90% of AAA quality.

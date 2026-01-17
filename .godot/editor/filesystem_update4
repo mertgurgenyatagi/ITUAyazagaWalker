@@ -1,0 +1,4 @@
+res://scripts/player_animation.gd
+res://scripts/scene_setup.gd
+res://scripts/player_movement.gd
+res://scripts/camera_controller.gd

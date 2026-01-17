@@ -1,0 +1,223 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1768675009
+AAA Third-Person Movement and Camera.txt::TextFile::-1::1768669881::0::1::::<><><>0<>0<><>::
+blob (1).txt::TextFile::-1::1768667415::0::1::::<><><>0<>0<><>::
+blob (2).txt::TextFile::-1::1768667422::0::1::::<><><>0<>0<><>::
+blob (3).txt::TextFile::-1::1768667628::0::1::::<><><>0<>0<><>::
+blob (4).txt::TextFile::-1::1768667629::0::1::::<><><>0<>0<><>::
+blob (5).txt::TextFile::-1::1768667646::0::1::::<><><>0<>0<><>::
+blob.txt::TextFile::-1::1768667407::0::1::::<><><>0<>0<><>::
+idle.fbx::PackedScene::5826643684018792572::1768647908::1768675050::1::::<><><>0<>0<>76a20e3a54faf1921ca24c5cb1baabca<>res://.godot/imported/idle.fbx-d448a60d7d4eeb981416c717a7bda7c0.scn::
+REQUIRED_ASSETS.txt::TextFile::-1::1768670225::0::1::::<><><>0<>0<><>::
+walking.fbx::PackedScene::6923203822983662888::1768647908::1768675050::1::::<><><>0<>0<>0e406871887d2d2f6b563312f3d41fae<>res://.godot/imported/walking.fbx-654b091033a254a645f0c3a470780714.scn::
+::res://assets/::1768648325
+::res://assets/models/::1768672544
+ground_plane.glb::PackedScene::4499997644944542880::1768648023::1768649024::1::::<><><>0<>0<>c8a7682ea0b43a980bbc9524d1277d40<>res://.godot/imported/ground_plane.glb-92e171ccf315c59d59125fc17a17423c.scn::uid://ckq3jyfux5bt2::::res://assets/models/ground_plane_0.jpg
+ground_plane.gltf::PackedScene::7559780296586725682::1660797848::1768649089::0::::<><><>0<>0<>5172de1e013c1bc12f69a34eeb7ac150<>::
+ground_plane_0.jpg::CompressedTexture2D::5509477264999138117::1768649018::1768649098::1::::<><><>0<>0<>e5c06f77f5be46431fcd8016b5fe84ec<>res://.godot/imported/ground_plane_0.jpg-10f09ab60a63ebcdf9b596fbc753763b.s3tc.ctex::
+idle.glb::PackedScene::3957205783188871988::1768649568::1768668459::1::::<><><>0<>0<>a02f6c2eea6534dce3be8948b7c6c42f<>res://.godot/imported/idle.glb-6157b7aecda5ecb89b37c8fe051425a1.scn::
+idle_look_around.glb::PackedScene::4003397787121446981::1768649568::1768668459::1::::<><><>0<>0<>2141a476fd2ea5d121632b9e42153336<>res://.godot/imported/idle_look_around.glb-99b5e50e0cc7bbe88362a6531fdd47a2.scn::
+idle_to_walk.glb::PackedScene::6276668755546663567::1768649558::1768668459::1::::<><><>0<>0<>fbaade0554990133305f7fbeb30ed86a<>res://.godot/imported/idle_to_walk.glb-115b49e775149b8e3a876af2617d816e.scn::
+left_strafe.glb::PackedScene::5457216376073526368::1768649562::1768668459::1::::<><><>0<>0<>50696023f7e05419684ce744bd02965f<>res://.godot/imported/left_strafe.glb-85cb1a3a37d65a56d6b6aa6f1beb0dd3.scn::
+player_character.fbx::PackedScene::276003162225323812::1768545596::1768649063::1::::<><><>0<>0<>1181aa86e7eadded7371a0a6d57db40b<>res://.godot/imported/player_character.fbx-0b08876f89826394ab9e71fb759b307a.scn::uid://c1l3lm8fsk0nn::::res://assets/models/player_character_0.png<>uid://cy8fkxte7tn3u::::res://assets/models/player_character_3.png<>uid://bk2lt7u84i88p::::res://assets/models/player_character_4.png
+player_character.glb::PackedScene::7214706517588302503::1768636642::1768649087::1::::<><><>0<>0<>adca49220879731d1cab49da677e2ba2<>res://.godot/imported/player_character.glb-f7f799d966716d97c86e77252cfcc52a.scn::uid://bmp6fc6pyjeht::::res://assets/models/player_character_Ch02_1001_Diffuse.png<>uid://c0ahg7thw1v7i::::res://assets/models/player_character_Ch02_1001_Glossiness.png<>uid://bgxmdy1rcforu::::res://assets/models/player_character_Ch02_1001_Normal.png<>uid://da23v7qyqqm71::::res://assets/models/player_character_Ch02_1002_Diffuse.png<>uid://cwvkoce0cq7g8::::res://assets/models/player_character_Ch02_1002_Normal.png
+player_character.gltf::PackedScene::6450262405939948795::1768636770::1768649095::0::::<><><>0<>0<>90d267871b64d6bfd141912fed688a02<>::
+player_character_0.png::CompressedTexture2D::6622179858310517499::1768649029::1768649098::1::::<><><>0<>0<>93d91b1625b906b3d85ee4e1e09a68e2<>res://.godot/imported/player_character_0.png-bd40dc068e70d09a348b38093a14c1fb.s3tc.ctex::
+player_character_1.png::CompressedTexture2D::4346827762675769116::1768649036::1768649036::1::::<><><>0<>0<>eacb8d3383d723e35f34927dd8d02bf1<>res://.godot/imported/player_character_1.png-7603798a04083598fab6a09380acb33b.ctex::
+player_character_2.png::CompressedTexture2D::987811345547820751::1768649039::1768649042::1::::<><><>0<>0<>7c3e8783cb9d45ababe926962ed7fcaf<>res://.godot/imported/player_character_2.png-3eb13f0d59f0286e6bd9c9fb86203c52.ctex::
+player_character_3.png::CompressedTexture2D::6525820761099437656::1768649049::1768649098::1::::<><><>0<>0<>b4a3b7240aad78c90eba5be902278892<>res://.godot/imported/player_character_3.png-a18154414c833eaa2d621937b12f6fa8.s3tc.ctex::
+player_character_4.png::CompressedTexture2D::3144750849619432357::1768649057::1768649098::1::::<><><>0<>0<>d89d8fe2dd31f95bae17c2716073646c<>res://.godot/imported/player_character_4.png-1f726bd1685392fd5f5f8a682a30291d.s3tc.ctex::
+player_character_5.png::CompressedTexture2D::5779669489427673262::1768649060::1768649060::1::::<><><>0<>0<>aba5400d2cb1ac26be4fbb16ac2fb575<>res://.godot/imported/player_character_5.png-fc615989cb609c97e192a2b077254cfa.ctex::
+player_character_Ch02_1001_Diffuse.png::CompressedTexture2D::3261543783055270393::1768649072::1768649097::1::::<><><>0<>0<>9198dbdb1d7f053465e7b1542e3403e1<>res://.godot/imported/player_character_Ch02_1001_Diffuse.png-67e15185ea2711f22d0f1a8896c7b359.s3tc.ctex::
+player_character_Ch02_1001_Glossiness.png::CompressedTexture2D::6527999902496789484::1768649079::1768649097::1::::<><><>0<>0<>e8fac4c332d3ba4b374089eb79bcd0af<>res://.godot/imported/player_character_Ch02_1001_Glossiness.png-dc91e60370666b02d5a6241bb053978e.s3tc.ctex::
+player_character_Ch02_1001_Normal.png::CompressedTexture2D::2855769696660188918::1768649065::1768649098::1::::<><><>0<>0<>b95d97fbba2be2dcfbeb00437a127d52<>res://.godot/imported/player_character_Ch02_1001_Normal.png-cf683c75911201301c5ee2684f75f138.s3tc.ctex::
+player_character_Ch02_1001_Specular.png::CompressedTexture2D::4864374247501890519::1768649064::1768649064::1::::<><><>0<>0<>86f852b85b028cfca925472c0d70c469<>res://.godot/imported/player_character_Ch02_1001_Specular.png-54404a5e1b36771bb3341b3d2f89d9d9.ctex::
+player_character_Ch02_1002_Diffuse.png::CompressedTexture2D::7216739534484931594::1768649084::1768649098::1::::<><><>0<>0<>487bc2dccf8b303b3eb8c0408e99cd23<>res://.godot/imported/player_character_Ch02_1002_Diffuse.png-07a48ca6c77ca223ec4f7aafc53b1ff2.s3tc.ctex::
+player_character_Ch02_1002_Normal.png::CompressedTexture2D::6360980143665645357::1768649083::1768649098::1::::<><><>0<>0<>47075e3056249208e27f9b41dfba3e42<>res://.godot/imported/player_character_Ch02_1002_Normal.png-5c5341f509d1d9292719d68b4e9461f6.s3tc.ctex::
+right_strafe.glb::PackedScene::3139371729722953794::1768649560::1768668459::1::::<><><>0<>0<>c8800ded540785b0b84b84c1e366d873<>res://.godot/imported/right_strafe.glb-346022848f12479a4549f86625a45cfa.scn::
+run.glb::PackedScene::2468648238491942918::1768649556::1768668459::1::::<><><>0<>0<>83a2df5e316f754198cb37e3a5fbdb31<>res://.godot/imported/run.glb-e0f0facc583282175c7a5d4aacc560ce.scn::
+run_turn_left.glb::PackedScene::6691963774193172090::1768661120::1768672544::1::::<><><>0<>0<>26b12f1be25dc3ad19dd17d6829ee3e8<>res://.godot/imported/run_turn_left.glb-e4dd803531fbddf1e593140e507e1212.scn::
+run_turn_right.glb::PackedScene::3244206255693409345::1768661122::1768672544::1::::<><><>0<>0<>e17b733e769268467c0d2f7ce70e1e2b<>res://.godot/imported/run_turn_right.glb-f3fb2da7178be6e9c5c6317287cd173a.scn::
+start_walk.glb::PackedScene::3971791251680101304::1768661122::1768672544::1::::<><><>0<>0<>bcb695188a061769e80047e58bd3e7f0<>res://.godot/imported/start_walk.glb-fe24a49b70c040dfd4cf8d79b349a9b8.scn::
+stop_walk.glb::PackedScene::8207667658311962781::1768661116::1768672544::1::::<><><>0<>0<>b4518ce97b15e25baae8be3dc4a1358a<>res://.godot/imported/stop_walk.glb-35b3218765af044b02318c1cdc17920b.scn::
+walk.glb::PackedScene::5134898627842849967::1768649562::1768668459::1::::<><><>0<>0<>7da9db8a0039f3c26f8ff8d8e78d7c0b<>res://.godot/imported/walk.glb-5cd890111710adbc17c50c915558ff63.scn::
+walk_back.glb::PackedScene::8706253469679728459::1768649560::1768668459::1::::<><><>0<>0<>e8e7b44a028c0a4d13d534beb589c816<>res://.godot/imported/walk_back.glb-80a6f97d2479a9c8751f5c3241d0b597.scn::
+walk_to_idle.glb::PackedScene::7891887355791876743::1768649558::1768668459::1::::<><><>0<>0<>d3e0d6a1c6cb461fd617689a7824a0f2<>res://.godot/imported/walk_to_idle.glb-9bfafeca905c64ccfd10269d4262bca1.scn::
+walk_turn_180.glb::PackedScene::3602933043733839383::1768661114::1768672544::1::::<><><>0<>0<>c9067a98d0873c1a12991f7401fc6d58<>res://.godot/imported/walk_turn_180.glb-09f19f3eb252c7f26010d4c32054f62a.scn::
+walk_turn_left.glb::PackedScene::3510863656465929401::1768661120::1768672544::1::::<><><>0<>0<>1c1c414b12155f7f1d8e056f7d497ab2<>res://.godot/imported/walk_turn_left.glb-4698490aeb2fad8cdeb601f8645e3a74.scn::
+walk_turn_right.glb::PackedScene::8953705899425525866::1768661116::1768672544::1::::<><><>0<>0<>086851d12b0140a75a8a869b8e352614<>res://.godot/imported/walk_turn_right.glb-00d183736780a4f9088ff15657225a2f.scn::
+::res://assets/textures/::1768649018
+ground_plane_albedo.jpeg::CompressedTexture2D::2600794571875181822::1660797824::1768649018::1::::<><><>0<>0<>6bb1d1b3882b74daf306b389d45dbf62<>res://.godot/imported/ground_plane_albedo.jpeg-d0c6b8af969a0d2fa7781ab745289564.ctex::
+player_character_normal.png::CompressedTexture2D::1470065042479411244::1768534932::1768649010::1::::<><><>0<>0<>b2bca70e7edd416c5c3deef26856ed35<>res://.godot/imported/player_character_normal.png-44fca893227a516d38b1792d58d1618a.ctex::
+::res://docs/::1768658611
+STEP1_ASSETS.md::TextFile::-1::1768609138::0::1::::<><><>0<>0<><>::
+STEP3_ASSETS.md::TextFile::-1::1768658611::0::1::::<><><>0<>0<><>::
+::res://Human Animations/::1768673772
+::res://Human Animations/Animations/::1768673771
+::res://Human Animations/Animations/Female/::1768673771
+::res://Human Animations/Animations/Female/Idles/::1768673940
+HumanF@Idle01-Idle02.fbx::PackedScene::6349799198096294618::1764148398::1768673940::1::::<><><>0<>0<>ba392ab072746fddcb958dfa78e491ba<>res://.godot/imported/HumanF@Idle01-Idle02.fbx-02bc929701e5cc85fc9177d2764390a7.scn::
+HumanF@Idle01.fbx::PackedScene::2350560769228862651::1764148333::1768673940::1::::<><><>0<>0<>f59ad0af5f8a0fda318c48015c8c381a<>res://.godot/imported/HumanF@Idle01.fbx-b2db9850a888a69bd9a80b95f554dc28.scn::
+HumanF@Idle02-Idle01.fbx::PackedScene::2684016681275322333::1764148388::1768673940::1::::<><><>0<>0<>db041204cc8ec599c95f5bcc2424da4b<>res://.godot/imported/HumanF@Idle02-Idle01.fbx-6e9c013464cf1cac2958384d7f3ac97d.scn::
+HumanF@Idle02.fbx::PackedScene::3476245714932764317::1764148341::1768673940::1::::<><><>0<>0<>9f95c55ff9343c17d818b68dfd5c7bfb<>res://.godot/imported/HumanF@Idle02.fbx-496af71db4b0fc55d1dcb90d7a7accd6.scn::
+::res://Human Animations/Animations/Female/Movement/::1768673771
+::res://Human Animations/Animations/Female/Movement/Jump/::1768673940
+HumanF@Fall01.fbx::PackedScene::5502623184861624603::1764148361::1768673940::1::::<><><>0<>0<>2a4f52ba7149e176b1c28c13c36773b4<>res://.godot/imported/HumanF@Fall01.fbx-a27cbab77e4b320a6245b332b966adfd.scn::
+HumanF@Jump01 - Begin.fbx::PackedScene::81492512243608303::1764148376::1768673940::1::::<><><>0<>0<>a0cffd2321a8b9628fb2fa02b6e67805<>res://.godot/imported/HumanF@Jump01 - Begin.fbx-b242a501e5515db92a9a18c7744c626c.scn::
+HumanF@Jump01 - Land.fbx::PackedScene::7089198720752856520::1764148339::1768673940::1::::<><><>0<>0<>34e5ce40ad80fd5f1d0a077fece6aa1a<>res://.godot/imported/HumanF@Jump01 - Land.fbx-05dcfee3a6044a605c4ad3bf7c679f11.scn::
+HumanF@Jump01 [RM] - Begin.fbx::PackedScene::5136288088595854496::1764148382::1768673940::1::::<><><>0<>0<>826bee37f6971d0f613b7eaef7e680e4<>res://.godot/imported/HumanF@Jump01 [RM] - Begin.fbx-e7308815d7f9f50668f7a3c1e81c2c5c.scn::
+HumanF@Jump01 [RM] - Land.fbx::PackedScene::7882611898595970815::1764148344::1768673940::1::::<><><>0<>0<>3d080d2203bb824dc9c5fbd3f41908c6<>res://.godot/imported/HumanF@Jump01 [RM] - Land.fbx-c62f3004561109f60f328758b18c612a.scn::
+HumanF@Jump01 [RM].fbx::PackedScene::4065979996162131598::1764148346::1768673940::1::::<><><>0<>0<>3dc8d520a5dc992e1bd9ad17fe41db9d<>res://.godot/imported/HumanF@Jump01 [RM].fbx-3458d179e62b8563f378843651262759.scn::
+HumanF@Jump01.fbx::PackedScene::6693326336717713429::1764148387::1768673939::1::::<><><>0<>0<>556d3c7db52fd9e12571e5406a0e57c1<>res://.godot/imported/HumanF@Jump01.fbx-2bcc0f1a4520693d4f124c1d441caf28.scn::
+::res://Human Animations/Animations/Female/Movement/Run/::1768673939
+HumanF@Run01_Backward.fbx::PackedScene::4760605957578725818::1764148379::1768673939::1::::<><><>0<>0<>311edfaf94212d8205c8a02911f55600<>res://.godot/imported/HumanF@Run01_Backward.fbx-bcd7c1e300014bdeb1d055c154b0299a.scn::
+HumanF@Run01_BackwardLeft.fbx::PackedScene::6738782551260046387::1764148339::1768673938::1::::<><><>0<>0<>ceef6a6e3e6193dfc3ff3003a1ad3968<>res://.godot/imported/HumanF@Run01_BackwardLeft.fbx-87958c79c155e3b538aef05b9ca6e084.scn::
+HumanF@Run01_BackwardRight.fbx::PackedScene::6112945642927499274::1764148334::1768673938::1::::<><><>0<>0<>d214a522e0bc2dd6e49b47c440176bf9<>res://.godot/imported/HumanF@Run01_BackwardRight.fbx-9c6dc1d0ee64b8e97053ef571c170cfb.scn::
+HumanF@Run01_Forward.fbx::PackedScene::7481844318281432253::1764148348::1768673938::1::::<><><>0<>0<>7f6951a8ee571e65b75b90432e68f370<>res://.godot/imported/HumanF@Run01_Forward.fbx-7215b55366a475e211d8947f07daacf4.scn::
+HumanF@Run01_ForwardLeft.fbx::PackedScene::4605860166541463823::1764148386::1768673938::1::::<><><>0<>0<>faae2d148ecd9127a12dbfbeb0740e91<>res://.godot/imported/HumanF@Run01_ForwardLeft.fbx-af80cf83823e322934ef3ff79757f661.scn::
+HumanF@Run01_ForwardRight.fbx::PackedScene::3108856352503760346::1764148351::1768673938::1::::<><><>0<>0<>c16e2070b408b5b82dd9a593281073a2<>res://.godot/imported/HumanF@Run01_ForwardRight.fbx-0a16124aab909d5be3ebcf9a2134341b.scn::
+HumanF@Run01_Left.fbx::PackedScene::6771512354745835306::1764148349::1768673938::1::::<><><>0<>0<>dbcbace05411be4ed20e4e775adbe41c<>res://.godot/imported/HumanF@Run01_Left.fbx-5b1da94e61936aae8ffde7961315509d.scn::
+HumanF@Run01_Right.fbx::PackedScene::3578070065371702611::1764148392::1768673938::1::::<><><>0<>0<>abcda346901d5aa9573c72acfb2cf80f<>res://.godot/imported/HumanF@Run01_Right.fbx-f319e194793dd8466797a5b9eaa1db67.scn::
+::res://Human Animations/Animations/Female/Movement/Run/RootMotion/::1768673939
+HumanF@Run01_Backward [RM].fbx::PackedScene::9057027435025359551::1764148363::1768673939::1::::<><><>0<>0<>05267e0f7febf185bb0b470be7451f00<>res://.godot/imported/HumanF@Run01_Backward [RM].fbx-308da7b4ad3f4355292d07578877f813.scn::
+HumanF@Run01_BackwardLeft [RM].fbx::PackedScene::887774538125639903::1764148333::1768673939::1::::<><><>0<>0<>9bd9e9da3f141fc05e6f5ca0b7f87eff<>res://.godot/imported/HumanF@Run01_BackwardLeft [RM].fbx-38dadb3b8313144ce0e7eb17cb1dab6e.scn::
+HumanF@Run01_BackwardRight [RM].fbx::PackedScene::2265019785188151935::1764148354::1768673939::1::::<><><>0<>0<>56a3efc077cc7c0bdb88af0a61537d77<>res://.godot/imported/HumanF@Run01_BackwardRight [RM].fbx-8ad3ea28b4ead8a52aaa37ed4fa092be.scn::
+HumanF@Run01_Forward [RM].fbx::PackedScene::8477968319706536335::1764148378::1768673939::1::::<><><>0<>0<>e9d1f81c435fa09b616ac5b16a0146c0<>res://.godot/imported/HumanF@Run01_Forward [RM].fbx-f35b788c18b0e057a9aeb449438f70ae.scn::
+HumanF@Run01_ForwardLeft [RM].fbx::PackedScene::5576902818412276761::1764148380::1768673939::1::::<><><>0<>0<>7e0764ddbfb43d29f8123ce9a26c237a<>res://.godot/imported/HumanF@Run01_ForwardLeft [RM].fbx-1fb0b03ba56cfbb432ebac12cb933ab3.scn::
+HumanF@Run01_ForwardRight [RM].fbx::PackedScene::2339535099836169283::1764148335::1768673939::1::::<><><>0<>0<>77c019e17170114fe6dc121ce1ead59e<>res://.godot/imported/HumanF@Run01_ForwardRight [RM].fbx-eb36157612857753f2ad06715aeceb1f.scn::
+HumanF@Run01_Left [RM].fbx::PackedScene::7216001195078792797::1764148399::1768673939::1::::<><><>0<>0<>619ad8376273ad2e90e185be9d18b3c3<>res://.godot/imported/HumanF@Run01_Left [RM].fbx-b6d9a5442dd07c962c5b4ad6368f066a.scn::
+HumanF@Run01_Right [RM].fbx::PackedScene::5165797979748388394::1764148358::1768673939::1::::<><><>0<>0<>56368736d008b1b1b715687ee6223466<>res://.godot/imported/HumanF@Run01_Right [RM].fbx-897b143197bf1cdf16e8eb9eb0b75adc.scn::
+::res://Human Animations/Animations/Female/Movement/Sprint/::1768673943
+HumanF@Sprint01_Forward.fbx::PackedScene::568458491311945322::1764148396::1768673943::1::::<><><>0<>0<>aec2cd18f07ecd0886b5b46926fcaa7d<>res://.godot/imported/HumanF@Sprint01_Forward.fbx-79784e335e296fdabb5f4553a49faea3.scn::
+HumanF@Sprint01_ForwardLeft.fbx::PackedScene::5555073976428109950::1764148358::1768673943::1::::<><><>0<>0<>611d929df52eed573f1192f53c707687<>res://.godot/imported/HumanF@Sprint01_ForwardLeft.fbx-fe5b3d5712596b34407b05f1577f9e32.scn::
+HumanF@Sprint01_ForwardRight.fbx::PackedScene::6737680834880511655::1764148394::1768673943::1::::<><><>0<>0<>3a79ee522ce48cf2569ca1d3ead83de5<>res://.godot/imported/HumanF@Sprint01_ForwardRight.fbx-a6b3eaa3b75ecbd832eb202f86e1a110.scn::
+HumanF@Sprint01_Left.fbx::PackedScene::4881953837389625274::1764148381::1768673943::1::::<><><>0<>0<>12eb65680eb44b5bb57eef7ea5561d91<>res://.godot/imported/HumanF@Sprint01_Left.fbx-77e8676652c6ac818b32f2adb68c0ec7.scn::
+HumanF@Sprint01_Right.fbx::PackedScene::6695321237381593319::1764148346::1768673943::1::::<><><>0<>0<>994e4b1edf0aef5002d9a1baec5ec4fb<>res://.godot/imported/HumanF@Sprint01_Right.fbx-d5055297debc580390453add35bb2cdc.scn::
+::res://Human Animations/Animations/Female/Movement/Sprint/RootMotion/::1768673943
+HumanF@Sprint01_Forward [RM].fbx::PackedScene::2521728397408716732::1764148395::1768673938::1::::<><><>0<>0<>8b50ca4da53ec4035fdb809abc9aa2fc<>res://.godot/imported/HumanF@Sprint01_Forward [RM].fbx-3f28690ebe8058efc61ebfb625166753.scn::
+HumanF@Sprint01_ForwardLeft [RM].fbx::PackedScene::3442186350274119777::1764148392::1768673938::1::::<><><>0<>0<>3ac8048bf5addcd97515a0433802e46c<>res://.godot/imported/HumanF@Sprint01_ForwardLeft [RM].fbx-de511a728e265eff900be01a118ab046.scn::
+HumanF@Sprint01_ForwardRight [RM].fbx::PackedScene::7847626513724009493::1764148366::1768673938::1::::<><><>0<>0<>3ad90cc2a6f8ae1230a5c440560018c9<>res://.godot/imported/HumanF@Sprint01_ForwardRight [RM].fbx-c9a5782050b7dfe3b2ed613db6232553.scn::
+HumanF@Sprint01_Left [RM].fbx::PackedScene::4670330361255533920::1764148366::1768673943::1::::<><><>0<>0<>b317d098525cdb618b85c6dfd5b3215c<>res://.godot/imported/HumanF@Sprint01_Left [RM].fbx-ed21f9cfea07d8d0163e772eebc1e19f.scn::
+HumanF@Sprint01_Right [RM].fbx::PackedScene::4991153152317705082::1764148372::1768673943::1::::<><><>0<>0<>13b11b505bbc1a8863de292f20411428<>res://.godot/imported/HumanF@Sprint01_Right [RM].fbx-3f81ff3e3c331ccb0dc066465af647c4.scn::
+::res://Human Animations/Animations/Female/Movement/Turn/::1768673943
+HumanF@Turn01_Left [RM].fbx::PackedScene::8651675863830758464::1764148384::1768673943::1::::<><><>0<>0<>696b6a84526f6838bedf1ea15969a413<>res://.godot/imported/HumanF@Turn01_Left [RM].fbx-8deb2d8a5168d78df5bab9c5d582a45d.scn::
+HumanF@Turn01_Left.fbx::PackedScene::2705103559525773744::1764148371::1768673943::1::::<><><>0<>0<>df49e42461fb4b473b112ff929a7881e<>res://.godot/imported/HumanF@Turn01_Left.fbx-b6c80aa2d0fb565b276010885dbf3cc7.scn::
+HumanF@Turn01_Right [RM].fbx::PackedScene::8081063174309505361::1764148363::1768673943::1::::<><><>0<>0<>48360eb6b608d281b82ff2ebcfbcf7e6<>res://.godot/imported/HumanF@Turn01_Right [RM].fbx-74bdfe991101bb506244765712db0468.scn::
+HumanF@Turn01_Right.fbx::PackedScene::1252016002395626266::1764148378::1768673942::1::::<><><>0<>0<>90ca1ee472f95890f2d31b328afb1b88<>res://.godot/imported/HumanF@Turn01_Right.fbx-ec345eab370fa3ae61369d891fd85dc9.scn::
+::res://Human Animations/Animations/Female/Movement/Walk/::1768673942
+HumanF@Walk01_Backward.fbx::PackedScene::5211010915380107080::1764148354::1768673942::1::::<><><>0<>0<>6aa8908b0960ab865a5bec70978cdc0a<>res://.godot/imported/HumanF@Walk01_Backward.fbx-ebe7f7070bf93c56fd7d6ebb8eaa1498.scn::
+HumanF@Walk01_BackwardLeft.fbx::PackedScene::5259090362986420934::1764148389::1768673941::1::::<><><>0<>0<>4b18d8e7154d94e79818bc814100e10d<>res://.godot/imported/HumanF@Walk01_BackwardLeft.fbx-fd1c5bac12f36dd9e00fd4808bdfe3c5.scn::
+HumanF@Walk01_BackwardRight.fbx::PackedScene::809896830582387769::1764148335::1768673941::1::::<><><>0<>0<>f913d34e701fadffb2eef2c9a4084e53<>res://.godot/imported/HumanF@Walk01_BackwardRight.fbx-22d2e930c1658da42556424aa57da86b.scn::
+HumanF@Walk01_Forward.fbx::PackedScene::2353362131821554775::1764148344::1768673941::1::::<><><>0<>0<>96aae846d8e64a73a3cd3ad012cf88a8<>res://.godot/imported/HumanF@Walk01_Forward.fbx-e2d8f4d94135a6296dacfa7b583ea774.scn::
+HumanF@Walk01_ForwardLeft.fbx::PackedScene::3434452961558184417::1764148362::1768673941::1::::<><><>0<>0<>0cf4bf0fe57738ef781d6f862e24c16d<>res://.godot/imported/HumanF@Walk01_ForwardLeft.fbx-20b7b3ae099bbcf22ed750774695aedb.scn::
+HumanF@Walk01_ForwardRight.fbx::PackedScene::1636472522758079633::1764148374::1768673941::1::::<><><>0<>0<>320f5e87a580db5a1ff15c2d4e65eddc<>res://.godot/imported/HumanF@Walk01_ForwardRight.fbx-3097f6296dcb9b6dcade192b5cbca83b.scn::
+HumanF@Walk01_Left.fbx::PackedScene::1385865485098424045::1764148339::1768673941::1::::<><><>0<>0<>614e80ece66aac335f7a6568ccd192e8<>res://.godot/imported/HumanF@Walk01_Left.fbx-1bc4dfcaac4a49236b0ef0a97ef8e6b9.scn::
+HumanF@Walk01_Right.fbx::PackedScene::2646814895428565707::1764148360::1768673941::1::::<><><>0<>0<>c7b244a5d40c90a88afbc5d04f462187<>res://.godot/imported/HumanF@Walk01_Right.fbx-ff219b67800d74bfb87995d40914d701.scn::
+::res://Human Animations/Animations/Female/Movement/Walk/RootMotion/::1768673942
+HumanF@Walk01_Backward [RM].fbx::PackedScene::5438126293110629945::1764148345::1768673942::1::::<><><>0<>0<>2613e9777a58d447767bc357cc5d6234<>res://.godot/imported/HumanF@Walk01_Backward [RM].fbx-d20f768a1efb2a24ee68a9151bea120c.scn::
+HumanF@Walk01_BackwardLeft [RM].fbx::PackedScene::3942461894011887888::1764148376::1768673942::1::::<><><>0<>0<>3e7569f55f284d53e70f1d978aec3090<>res://.godot/imported/HumanF@Walk01_BackwardLeft [RM].fbx-c479a953fa70657849d47df8bb7f25a3.scn::
+HumanF@Walk01_BackwardRight [RM].fbx::PackedScene::3856609618358720283::1764148353::1768673942::1::::<><><>0<>0<>5764edc65c8fed8bed01f73214c28f17<>res://.godot/imported/HumanF@Walk01_BackwardRight [RM].fbx-688528132b04ddeb990a3b324382bcdd.scn::
+HumanF@Walk01_Forward [RM].fbx::PackedScene::9196228150808087874::1764148366::1768673942::1::::<><><>0<>0<>860affc30512ae1a566050aad84c5ae1<>res://.godot/imported/HumanF@Walk01_Forward [RM].fbx-da4e82d4e6b7bd03cea17a2af31e9f2b.scn::
+HumanF@Walk01_ForwardLeft [RM].fbx::PackedScene::4306964404513378445::1764148352::1768673942::1::::<><><>0<>0<>b952c1c1f2fdc33b107ba302b29487e5<>res://.godot/imported/HumanF@Walk01_ForwardLeft [RM].fbx-7317b6b5ae80086c3ffc039838d9dfc3.scn::
+HumanF@Walk01_ForwardRight [RM].fbx::PackedScene::804710353212994875::1764148376::1768673942::1::::<><><>0<>0<>0aaf4011ae3d1a2de0bbf2d870a461f8<>res://.godot/imported/HumanF@Walk01_ForwardRight [RM].fbx-7da97b9ffda7a9a9683ebe0e53afcec1.scn::
+HumanF@Walk01_Left [RM].fbx::PackedScene::6568385932008346886::1764148388::1768673942::1::::<><><>0<>0<>02684a23c0ddbeaed532072d2eb0866a<>res://.godot/imported/HumanF@Walk01_Left [RM].fbx-9cb5399536b31e822a7831427c8df45f.scn::
+HumanF@Walk01_Right [RM].fbx::PackedScene::5964127997316399775::1764148364::1768673942::1::::<><><>0<>0<>3c64cd7845433b8975a12304d30727bf<>res://.godot/imported/HumanF@Walk01_Right [RM].fbx-1c7b55df47ac5922db086790a51453a9.scn::
+::res://Human Animations/Animations/Female/Social/::1768673771
+::res://Human Animations/Animations/Female/Social/Conversation/::1768673941
+HumanF@Talk01.fbx::PackedScene::2149247162653892170::1764148395::1768673941::1::::<><><>0<>0<>766cd2b8347e60db54bfb7bcd06a60fa<>res://.godot/imported/HumanF@Talk01.fbx-89f0ce1fbbf5904d0857db95f9490430.scn::
+::res://Human Animations/Animations/Male/::1768673771
+::res://Human Animations/Animations/Male/Idles/::1768673941
+HumanM@Idle01-Idle02.fbx::PackedScene::2425883539107709184::1764148331::1768673941::1::::<><><>0<>0<>f1e1a2bd3aa1e36caa0cf5d1376457ed<>res://.godot/imported/HumanM@Idle01-Idle02.fbx-c007d89f1201a2f09118203d93a004a0.scn::
+HumanM@Idle01.fbx::PackedScene::2186250962916942289::1764148355::1768673941::1::::<><><>0<>0<>f0da4a97e57f0a8d7e688b4628da56de<>res://.godot/imported/HumanM@Idle01.fbx-a669cc29d5d2e91851d7086dd2097341.scn::
+HumanM@Idle02-Idle01.fbx::PackedScene::9025759814842610263::1764148391::1768673940::1::::<><><>0<>0<>250a0593dab349b9f47d2a7a348fe803<>res://.godot/imported/HumanM@Idle02-Idle01.fbx-36bf7ed9f8929701bf1fe609ccff5feb.scn::
+HumanM@Idle02.fbx::PackedScene::6144601630074322989::1764148369::1768673931::1::::<><><>0<>0<>bff16f98eea61f79bc13a377b425a152<>res://.godot/imported/HumanM@Idle02.fbx-a4dc6555b734179f60354b8d769c7e51.scn::
+::res://Human Animations/Animations/Male/Movement/::1768673771
+::res://Human Animations/Animations/Male/Movement/Jump/::1768673931
+HumanM@Fall01.fbx::PackedScene::8433593360890986093::1764148336::1768673931::1::::<><><>0<>0<>dfc264d23004fed19b42bde51a126f13<>res://.godot/imported/HumanM@Fall01.fbx-fa485085ae53078da4f7b64a21ca172e.scn::
+HumanM@Jump01 - Begin.fbx::PackedScene::4690356937553971165::1764148377::1768673931::1::::<><><>0<>0<>cab5d5a56a0c2c64bcdb7ce5bd43cb6f<>res://.godot/imported/HumanM@Jump01 - Begin.fbx-69b0af2bb36da823b44db56492282958.scn::
+HumanM@Jump01 - Land.fbx::PackedScene::8398822775719785351::1764148383::1768673931::1::::<><><>0<>0<>640fc81648e1d3c5224adc5d405f5c8a<>res://.godot/imported/HumanM@Jump01 - Land.fbx-b8b5df99640baea486f059f0c5606ef1.scn::
+HumanM@Jump01 [RM] - Begin.fbx::PackedScene::6064991197177859815::1764148352::1768673931::1::::<><><>0<>0<>9bab36cd752049be0c46ab4a0d7b157c<>res://.godot/imported/HumanM@Jump01 [RM] - Begin.fbx-0ffa143153297124e76a2ac54a0849f3.scn::
+HumanM@Jump01 [RM] - Land.fbx::PackedScene::1743948912287087265::1764148400::1768673931::1::::<><><>0<>0<>3758645d853b17fc4545a9cfb99e3138<>res://.godot/imported/HumanM@Jump01 [RM] - Land.fbx-80f11c3b8f262ec72a4f0e2e119fe046.scn::
+HumanM@Jump01 [RM].fbx::PackedScene::7321074576056460402::1764148382::1768673931::1::::<><><>0<>0<>160eb85977061d4ddc1ec460ea40ec04<>res://.godot/imported/HumanM@Jump01 [RM].fbx-0f16ad475d61ff16ed4c8f42748d0877.scn::
+HumanM@Jump01.fbx::PackedScene::4103642523975547557::1764148340::1768673930::1::::<><><>0<>0<>740dfa9ffcb7817fea4d3863d7183044<>res://.godot/imported/HumanM@Jump01.fbx-bcf9a42ed302af73a8d4b8dc1f3ce1ac.scn::
+::res://Human Animations/Animations/Male/Movement/Run/::1768673929
+HumanM@Run01_Backward.fbx::PackedScene::3893619811855324156::1764148375::1768673929::1::::<><><>0<>0<>f872bc02e0bb55f092f5b4a46b3c7758<>res://.godot/imported/HumanM@Run01_Backward.fbx-91849377f608592a4e71cb7f0916fd8f.scn::
+HumanM@Run01_BackwardLeft.fbx::PackedScene::5203516138586002312::1764148332::1768673929::1::::<><><>0<>0<>4ffa1d28952a0ee3a68af54c4a1b96cc<>res://.godot/imported/HumanM@Run01_BackwardLeft.fbx-d4f3cacb48b36bee2493d641c6879c75.scn::
+HumanM@Run01_BackwardRight.fbx::PackedScene::2148217623672227622::1764148385::1768673929::1::::<><><>0<>0<>a84494c74cc6249f902af024a9a393af<>res://.godot/imported/HumanM@Run01_BackwardRight.fbx-8c8f4085eb370d81c29218879f5a86c3.scn::
+HumanM@Run01_Forward.fbx::PackedScene::7837519915210795642::1764148359::1768673929::1::::<><><>0<>0<>f22e53bbe02ce64bca5dab219e6e66e8<>res://.godot/imported/HumanM@Run01_Forward.fbx-b46affabb256f79d6647366f8a322ea3.scn::
+HumanM@Run01_ForwardLeft.fbx::PackedScene::4226665641458888563::1764148344::1768673929::1::::<><><>0<>0<>7473d06844b41203d8d48c5037f57ba6<>res://.godot/imported/HumanM@Run01_ForwardLeft.fbx-19b95473e5c6e9853b5105ae7f08f472.scn::
+HumanM@Run01_ForwardRight.fbx::PackedScene::5949897528458600544::1764148336::1768673929::1::::<><><>0<>0<>bb98024ce1c15cecf2d1ecce87e883ec<>res://.godot/imported/HumanM@Run01_ForwardRight.fbx-a6cbb236f3ddd75d0654a51bae31c9a1.scn::
+HumanM@Run01_Left.fbx::PackedScene::457053431405582316::1764148372::1768673929::1::::<><><>0<>0<>cb6a3f317949d6b174085fdde15e6df1<>res://.godot/imported/HumanM@Run01_Left.fbx-45fbc8abedc7b8d83a6878a7c42642a0.scn::
+HumanM@Run01_Right.fbx::PackedScene::2241742316531338192::1764148367::1768673929::1::::<><><>0<>0<>22fb815504380c099bb4f41f8da5a4c6<>res://.godot/imported/HumanM@Run01_Right.fbx-6ae47fb394350b47b00bdd32c456ee45.scn::
+::res://Human Animations/Animations/Male/Movement/Run/RootMotion/::1768673930
+HumanM@Run01_Backward [RM].fbx::PackedScene::53853253088486440::1764148345::1768673930::1::::<><><>0<>0<>0c22a080726007f687d620e30ac1fe88<>res://.godot/imported/HumanM@Run01_Backward [RM].fbx-01e2287200fc91b4276515f002de8433.scn::
+HumanM@Run01_BackwardLeft [RM].fbx::PackedScene::4257113169211494623::1764148388::1768673930::1::::<><><>0<>0<>37ed8d789b610f2cda6c1e5aa872d299<>res://.godot/imported/HumanM@Run01_BackwardLeft [RM].fbx-c209569ecb4840164391e8eb753efaaf.scn::
+HumanM@Run01_BackwardRight [RM].fbx::PackedScene::3185553309568344492::1764148349::1768673930::1::::<><><>0<>0<>abdfc7eb0f7b354fa1d98a143e21b16f<>res://.godot/imported/HumanM@Run01_BackwardRight [RM].fbx-2b6b14c3bbf8a4d50ed1caddf8e21a3f.scn::
+HumanM@Run01_Forward [RM].fbx::PackedScene::2016313371161342151::1764148369::1768673930::1::::<><><>0<>0<>edae067f6cf888445ae1dede21ae2f94<>res://.godot/imported/HumanM@Run01_Forward [RM].fbx-ed31e9814c8d32c5340caf06e8ca0216.scn::
+HumanM@Run01_ForwardLeft [RM].fbx::PackedScene::603394109116146747::1764148355::1768673930::1::::<><><>0<>0<>b7cd3847537f4a611f1db94916b8e7a6<>res://.godot/imported/HumanM@Run01_ForwardLeft [RM].fbx-2ac7b68d52da7145a1120fcfc2f5463c.scn::
+HumanM@Run01_ForwardRight [RM].fbx::PackedScene::1758904583748949859::1764148364::1768673930::1::::<><><>0<>0<>e8a59e336fbcfc7b8ac426ddb0f04473<>res://.godot/imported/HumanM@Run01_ForwardRight [RM].fbx-305cabf6f79187f76474342a813415de.scn::
+HumanM@Run01_Left [RM].fbx::PackedScene::3447756008603227503::1764148389::1768673930::1::::<><><>0<>0<>fcacc56d0fb7e91e2bc2832ede18aa9a<>res://.godot/imported/HumanM@Run01_Left [RM].fbx-7b5f148014952ae32b77cfcfbe519983.scn::
+HumanM@Run01_Right [RM].fbx::PackedScene::5722521184174330697::1764148383::1768673930::1::::<><><>0<>0<>a30ac9ac47258f4a3b660d676f1349a7<>res://.godot/imported/HumanM@Run01_Right [RM].fbx-7f83e9d254c1f4157ca968987cd68a29.scn::
+::res://Human Animations/Animations/Male/Movement/Sprint/::1768673938
+HumanM@Sprint01_Forward.fbx::PackedScene::7501681341971336211::1764148386::1768673938::1::::<><><>0<>0<>d6315202ad77f2bbbd8644a34b7ca407<>res://.godot/imported/HumanM@Sprint01_Forward.fbx-9e706b429243cf17c50a1e4b1dd035e1.scn::
+HumanM@Sprint01_ForwardLeft.fbx::PackedScene::6677483926664673563::1764148397::1768673937::1::::<><><>0<>0<>fca47f088c52f1897624275aee62565a<>res://.godot/imported/HumanM@Sprint01_ForwardLeft.fbx-152ae6b2291545b527952897547449e2.scn::
+HumanM@Sprint01_ForwardRight.fbx::PackedScene::793168772676584954::1764148362::1768673937::1::::<><><>0<>0<>174e815a253c64cec4522d8b8a5830c0<>res://.godot/imported/HumanM@Sprint01_ForwardRight.fbx-7bc37bf1c65c58e60b9ec67b003611a1.scn::
+HumanM@Sprint01_Left.fbx::PackedScene::8437623109168776899::1764148396::1768673937::1::::<><><>0<>0<>36c8effbaead91a9ba34f2ffa04351f8<>res://.godot/imported/HumanM@Sprint01_Left.fbx-f5add3145d079624b4ba7dac841b8e2c.scn::
+HumanM@Sprint01_Right.fbx::PackedScene::2805977600931776022::1764148332::1768673937::1::::<><><>0<>0<>08e983ae9ce3536656e8c028c1baaae0<>res://.godot/imported/HumanM@Sprint01_Right.fbx-58c3c7d0626eaf6f53cbb7642bdc3270.scn::
+::res://Human Animations/Animations/Male/Movement/Sprint/RootMotion/::1768673929
+HumanM@Sprint01_Forward [RM].fbx::PackedScene::8422313306173754723::1764148356::1768673929::1::::<><><>0<>0<>118cfa55ddd93dce20075875aeed7373<>res://.godot/imported/HumanM@Sprint01_Forward [RM].fbx-f68bb04524da23debb04277bf78d509a.scn::
+HumanM@Sprint01_ForwardLeft [RM].fbx::PackedScene::3492405998027196991::1764148387::1768673928::1::::<><><>0<>0<>6ae9fa68d52b9006334cdf49de12a7e0<>res://.godot/imported/HumanM@Sprint01_ForwardLeft [RM].fbx-39f58d803358009aa0eb5a09d038f08e.scn::
+HumanM@Sprint01_ForwardRight [RM].fbx::PackedScene::5294094656716246290::1764148397::1768673928::1::::<><><>0<>0<>75e8a3a6e17eb394c356cf1fe9aea67e<>res://.godot/imported/HumanM@Sprint01_ForwardRight [RM].fbx-5af94436265c7ff001574d433130a0d3.scn::
+HumanM@Sprint01_Left [RM].fbx::PackedScene::1267578910309300661::1764148337::1768673928::1::::<><><>0<>0<>414fec31086074d1d2d7db0326d22c20<>res://.godot/imported/HumanM@Sprint01_Left [RM].fbx-2b117f7fbad4c8ac9801be98cce615f9.scn::
+HumanM@Sprint01_Right [RM].fbx::PackedScene::3317439144444668682::1764148367::1768673928::1::::<><><>0<>0<>a34bd87862062ee1dd3d30ba32bd323f<>res://.godot/imported/HumanM@Sprint01_Right [RM].fbx-52c2ed7d4fcb62e4028495455540c810.scn::
+::res://Human Animations/Animations/Male/Movement/Turn/::1768673937
+HumanM@Turn01_Left [RM].fbx::PackedScene::9087026402780597235::1764148362::1768673937::1::::<><><>0<>0<>217efc7fad2955d0d0c04fb1953585fc<>res://.godot/imported/HumanM@Turn01_Left [RM].fbx-538081aaf880363b836f1e4b292b83a6.scn::
+HumanM@Turn01_Left.fbx::PackedScene::4163307138526985975::1764148359::1768673937::1::::<><><>0<>0<>2ad790dd4be1cb9aba18112b99aa9717<>res://.godot/imported/HumanM@Turn01_Left.fbx-86f3351a42cec4461d4fb0aae861f087.scn::
+HumanM@Turn01_Right [RM].fbx::PackedScene::246858282514752944::1764148365::1768673937::1::::<><><>0<>0<>d4153299657490443ef29dbcca890e02<>res://.godot/imported/HumanM@Turn01_Right [RM].fbx-27fc649ef7c94e0657dac73ebf137869.scn::
+HumanM@Turn01_Right.fbx::PackedScene::5689466154819012184::1764148333::1768673937::1::::<><><>0<>0<>247d73912d20beb2f1f51a4243514d7a<>res://.godot/imported/HumanM@Turn01_Right.fbx-b86b46ce6b10586def89e7635201b988.scn::
+::res://Human Animations/Animations/Male/Movement/Walk/::1768673936
+HumanM@Walk01_Backward.fbx::PackedScene::1438946356789798241::1764148397::1768673936::1::::<><><>0<>0<>2777536fe7535f754cbac1276ad12ab2<>res://.godot/imported/HumanM@Walk01_Backward.fbx-df6c91911ca878e734cb3d0e73ec9e18.scn::
+HumanM@Walk01_BackwardLeft.fbx::PackedScene::4499124083824553283::1764148356::1768673936::1::::<><><>0<>0<>454e0380c32bc9bc661e9b976645bd61<>res://.godot/imported/HumanM@Walk01_BackwardLeft.fbx-cad33fdf5dc06ef45a84ac4593dd4d07.scn::
+HumanM@Walk01_BackwardRight.fbx::PackedScene::1004779253799085003::1764148354::1768673936::1::::<><><>0<>0<>704f92bc997d170f0946282e45e376b6<>res://.godot/imported/HumanM@Walk01_BackwardRight.fbx-75b9a89191dcdf3d1b94525d4d9f5002.scn::
+HumanM@Walk01_Forward.fbx::PackedScene::5570653304565131397::1764148381::1768673936::1::::<><><>0<>0<>9b8c6a0b0b7d5e4dae74d2a306ef49b3<>res://.godot/imported/HumanM@Walk01_Forward.fbx-06752930d6dc97e44599e3565df9bf7d.scn::
+HumanM@Walk01_ForwardLeft.fbx::PackedScene::1024975262259962883::1764148347::1768673935::1::::<><><>0<>0<>fb851ca37c4edb9544774d856163b729<>res://.godot/imported/HumanM@Walk01_ForwardLeft.fbx-30ae61b490123b49296f4501995fc900.scn::
+HumanM@Walk01_ForwardRight.fbx::PackedScene::6384819100376842858::1764148390::1768673935::1::::<><><>0<>0<>4387c1b9ed840c408fc6cb36979df53b<>res://.godot/imported/HumanM@Walk01_ForwardRight.fbx-a4b39e9a781c55a00a366ff08cf435c2.scn::
+HumanM@Walk01_Left.fbx::PackedScene::8975824940602511951::1764148379::1768673935::1::::<><><>0<>0<>71fd4890f3e7e80f8ddf6a7ce7b5fc34<>res://.godot/imported/HumanM@Walk01_Left.fbx-e6daabf87dc0a57e77b69fee86bedf62.scn::
+HumanM@Walk01_Right.fbx::PackedScene::1608862453825117145::1764148343::1768673935::1::::<><><>0<>0<>0fb9919374fd5ef77375109b14966112<>res://.godot/imported/HumanM@Walk01_Right.fbx-f21818b4e453a4f1244526edf14d0830.scn::
+::res://Human Animations/Animations/Male/Movement/Walk/RootMotion/::1768673937
+HumanM@Walk01_Backward [RM].fbx::PackedScene::2311958078114205042::1764148393::1768673937::1::::<><><>0<>0<>5ba5b9cff19b592767d72012f5020470<>res://.godot/imported/HumanM@Walk01_Backward [RM].fbx-e07f0f5c88cfd8f7e86c4d969f2662be.scn::
+HumanM@Walk01_BackwardLeft [RM].fbx::PackedScene::1598556773067036894::1764148365::1768673937::1::::<><><>0<>0<>b9c7f0ce1c18f2ade626934e9349f8da<>res://.godot/imported/HumanM@Walk01_BackwardLeft [RM].fbx-39c79299f8b886768f54a7c32a5476e5.scn::
+HumanM@Walk01_BackwardRight [RM].fbx::PackedScene::8858553125359263834::1764148371::1768673937::1::::<><><>0<>0<>5630508b1ab37c089ab051d64b46dfca<>res://.godot/imported/HumanM@Walk01_BackwardRight [RM].fbx-92d8a4af98da2f30da207d0300210d54.scn::
+HumanM@Walk01_Forward [RM].fbx::PackedScene::4418582144290285013::1764148368::1768673936::1::::<><><>0<>0<>e6c435c96e6b4eafd8a4482c8c4948d0<>res://.godot/imported/HumanM@Walk01_Forward [RM].fbx-6aeefcd2bff3625f33bdc3ff8356a0b1.scn::
+HumanM@Walk01_ForwardLeft [RM].fbx::PackedScene::2352528839675722808::1764148338::1768673936::1::::<><><>0<>0<>437389d7b53223daeae3fe3da1bddcf0<>res://.godot/imported/HumanM@Walk01_ForwardLeft [RM].fbx-d745e217039a5d899e90f75979407ef8.scn::
+HumanM@Walk01_ForwardRight [RM].fbx::PackedScene::8021088509678819860::1764148369::1768673936::1::::<><><>0<>0<>7d0414466cbbae4a3d18dcdb1b2cfd75<>res://.godot/imported/HumanM@Walk01_ForwardRight [RM].fbx-baddf7e2453e87e62450acca0a235418.scn::
+HumanM@Walk01_Left [RM].fbx::PackedScene::4333475974460029123::1764148370::1768673936::1::::<><><>0<>0<>75ead190f8d408430638b7c6c9fb40b3<>res://.godot/imported/HumanM@Walk01_Left [RM].fbx-18a8ef91061a84c4dd014eaf95d96476.scn::
+HumanM@Walk01_Right [RM].fbx::PackedScene::3377951283775409465::1764148334::1768673936::1::::<><><>0<>0<>a5e71d43cb6d2df72088a7f47e5cb175<>res://.godot/imported/HumanM@Walk01_Right [RM].fbx-d1cd21a997770f7c0fd876cc6829485d.scn::
+::res://Human Animations/Animations/Male/Social/::1768673771
+::res://Human Animations/Animations/Male/Social/Conversation/::1768673935
+HumanM@Talk01.fbx::PackedScene::7887934212831289::1764148352::1768673935::1::::<><><>0<>0<>5464ddcda64181ed2947b4a6773e5358<>res://.godot/imported/HumanM@Talk01.fbx-b4ed87eab36dbb53f88e26e389547252.scn::
+::res://Human Animations/Animations/Masked Poses/::1768673935
+Human@HandsClosed01.fbx::PackedScene::2289773843833358716::1764148357::1768673935::1::::<><><>0<>0<>b0c49002659c63d625c85451d0ddcc5a<>res://.godot/imported/Human@HandsClosed01.fbx-e78ce8b6fe755ea835a5f5284518412e.scn::
+Human@ObjectGripHands01.fbx::PackedScene::1299228195616521487::1764148375::1768673935::1::::<><><>0<>0<>a15994a4ee5326bc8b6715b69b02fe91<>res://.godot/imported/Human@ObjectGripHands01.fbx-7fb37ecc741b9825dca6821dcd916cff.scn::
+::res://Human Animations/Materials/::1768673771
+::res://Human Animations/Models/::1768673935
+HumanF_Model.fbx::PackedScene::1345133623856529541::1764148337::1768673935::1::::<><><>0<>0<>b0a784a6d16a2d9f4e4a75894828389b<>res://.godot/imported/HumanF_Model.fbx-f7e82fb7079ffda8a5ace7806242a4ef.scn::
+HumanM_Model.fbx::PackedScene::6166967052639117377::1764148345::1768673933::1::::<><><>0<>0<>cf9a0d988bd5ee41fa336daf22a58016<>res://.godot/imported/HumanM_Model.fbx-62a446d454ce38c94ec8f9a5f4679f52.scn::
+::res://Human Animations/Models/Avatar Masks/::1768673771
+::res://Human Animations/Models/Avatar Masks/Arms/::1768673771
+::res://Human Animations/Models/Avatar Masks/Hands/::1768673772
+::res://Human Animations/Scripts/::1768673772
+::res://Human Animations/Textures/::1768673928
+HumanAnimations_ColorPalette.png::CompressedTexture2D::5942097498860178184::1764148342::1768673928::1::::<><><>0<>0<>69decbf2e20882318bec989faaa34529<>res://.godot/imported/HumanAnimations_ColorPalette.png-626ec87504305a23c8f939d1e8c42552.ctex::
+::res://Human Animations/Unity Demo Scenes/::1768673772
+::res://Human Animations/Unity Demo Scenes/Human Basic Motions/::1768673772
+::res://Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/::1768673772
+::res://Human Animations/Unity Demo Scenes/Human Basic Motions/Materials/::1768673772
+::res://Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/::1768673772
+::res://scenes/::1768648405
+main.tscn::PackedScene::3876556732527301341::1768654165::0::1::::<><><>0<>0<><>::res://scripts/scene_setup.gd
+::res://scripts/::1768654246
+camera_controller.gd::GDScript::5834667218372045544::1768672476::0::1::::<>Node3D<><>0<>0<><>::
+player_animation.gd::GDScript::6360759968779593888::1768675041::0::1::::<>Node<><>0<>0<><>::
+player_movement.gd::GDScript::3767031489266598591::1768675037::0::1::::<>CharacterBody3D<><>0<>0<><>::
+scene_setup.gd::GDScript::2088830239747118595::1768675030::0::1::::<>Node<><>0<>0<><>::

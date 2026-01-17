@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvh3k8nxq5d3j"]
+
+[ext_resource type="Script" path="res://scripts/scene_setup.gd" id="1_0w3xj"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_0w3xj")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 0)
+light_color = Color(1, 0.95, 0.8, 1)
+shadow_enabled = true
+
+# Note: Camera is now created programmatically by scene_setup.gd
